@@ -303,7 +303,7 @@ def upload(name_of_pack):
         "has_new_version": 0
     }
 
-    dir = rf"./mp3_upload/compressed_packs/{name_of_pack}/"
+    dir = rf"./compressed_packs/{name_of_pack}/"
     if not os.path.exists(dir):
         print("The MP3 directory does not exist.")
         return
