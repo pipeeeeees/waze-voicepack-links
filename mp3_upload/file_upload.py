@@ -333,7 +333,7 @@ def upload(name_of_pack):
 
 def main():
     """Main function to upload all voice packs."""
-    for folder in os.listdir(r"./mp3_upload/compressed_packs/"):
+    for folder in os.listdir(r"./compressed_packs/"):
         upload(folder)
 
 
