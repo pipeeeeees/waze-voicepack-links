@@ -303,7 +303,7 @@ def upload(name_of_pack):
         "has_new_version": 0
     }
 
-    dir = rf"./mp3_upload/compressed_packs/{name_of_pack}/"
+    dir = rf"./compressed_packs/{name_of_pack}/"
     if not os.path.exists(dir):
         print("The MP3 directory does not exist.")
         return
@@ -333,7 +333,7 @@ def upload(name_of_pack):
 
 def main():
     """Main function to upload all voice packs."""
-    for folder in os.listdir(r"./mp3_upload/compressed_packs/"):
+    for folder in os.listdir(r"./compressed_packs/"):
         upload(folder)
 
 

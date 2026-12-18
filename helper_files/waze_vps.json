@@ -34,7 +34,7 @@
     {
         "name": "Batman (Kevin Conroy)",
         "language": "English",
-        "uuid": "25aff279-476a-4031-a957-0ae982996ae1"
+        "uuid": "51dc342c-b8f7-4be6-bd8e-fb8ea20b604e"
     },
     {
         "name": "Boy Band",
@@ -95,7 +95,7 @@
     {
         "name": "Cookie Monster",
         "language": "English",
-        "uuid": "e5573cae-b627-41f6-8d85-4c781e64aaaa"
+        "uuid": "4c2dd36e-d40c-41a3-a23a-668bd65331ca"
     },
     {
         "name": "Cupid",
@@ -145,7 +145,7 @@
     {
         "name": "Forza Horizon 4 (Maurice LaMarche)",
         "language": "English",
-        "uuid": "9f7baf1d-16f4-4cb9-9e52-5b8e292aa8fb"
+        "uuid": "e0b1d638-0b5e-4551-9802-bba0689d9012"
     },
     {
         "name": "Fraggle Rock Red",
@@ -166,7 +166,7 @@
     {
         "name": "Honkai Star Rail (March 7th)",
         "language": "English",
-        "uuid": "04277f8e-078e-43ad-8de9-05a757c2b574"
+        "uuid": "31221bd0-fb6b-44fb-b2a7-dfaee3abc4d1"
     },
     {
         "name": "Jay Leno",
@@ -257,7 +257,7 @@
     {
         "name": "Owen Wilson (Lightning McQueen, Cars 3)",
         "language": "English",
-        "uuid": "a1ec68a0-e166-4e47-ad00-4d7c4a24ff8e"
+        "uuid": "fb67681e-6d82-4c09-a749-d64254bc6fcc"
     },
     {
         "name": "Pamela Paz (LatAm)",
@@ -314,7 +314,7 @@
     {
         "name": "Stephen (Steph) Curry",
         "language": "English",
-        "uuid": "16a9c62d-d946-4f0a-bcee-3af44add9a5b"
+        "uuid": "9fa2d4d3-2f85-401c-a9fe-808c9dc4fdf0"
     },
     {
         "name": "Stephen Colbert",
@@ -340,7 +340,7 @@
     {
         "name": "The Grand Tour (Clarkson, Hammond & May)",
         "language": "English",
-        "uuid": "fcbf97b4-bc6c-4e8f-a95c-c54a3f044e21"
+        "uuid": "1c588834-93b7-40b8-b433-3990d446aa16"
     },
     {
         "name": "The Queen",
@@ -489,6 +489,13 @@
         "notes": "From Mottola-TA town"
     },
     {
+        "name": "AraNasty",
+        "language": "English",
+        "uuid": "30762c2e-79b3-4cbc-93ce-8ba3f194ae56",
+        "author": "swagstylehub-cell",
+        "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/208"
+    },
+    {
         "name": "Auron",
         "language": "Spanish",
         "uuid": "3482511f-aa36-4cd1-9997-4dade0c7c62e",
@@ -529,7 +536,7 @@
     {
         "name": "Chalmette HeyBrah",
         "language": "English",
-        "uuid": "DB9B1866-26E8-4D05-BF81-A07F62342D18",
+        "uuid": "d9d2f1a7-7a67-490f-9bf2-0407e0c5cf01",
         "author": "Shane Ansardi",
         "author_link": "https://www.nola.com/entertainment_life/arts/meet-the-man-behind-the-chalmette-heybrah-driving-app-voice/article_3924e834-3187-11ee-b9e8-ab34f5cd6329.html",
         "notes": "of Louisiana. Miles only"
@@ -610,7 +617,7 @@
     {
         "name": "F1 2020",
         "language": "English",
-        "uuid": "561c4d75-666b-4f95-b5fa-de7b85646e01",
+        "uuid": "ee1b5f92-af3f-4e3e-a184-66759cd59709",
         "author": "austinyen56",
         "author_link": "https://github.com/austinyen56/Waze-F1-VO"
     },
@@ -629,7 +636,7 @@
     {
         "name": "Geralt (The Witcher)",
         "language": "Polish",
-        "uuid": "499471ac-044b-495c-b8f4-a55e18c6c36d",
+        "uuid": "2e19b711-3830-4ca2-8f40-4243e1189889",
         "author": "@Mroxer",
         "author_link": "https://discord.com/"
     },
@@ -903,6 +910,12 @@
         "author_link": "https://www.reddit.com/user/PaperCutOnPenisHead/"
     },
     {
+        "name": "Siri",
+        "language": "German",
+        "uuid": "f7f1c9d0-478a-4b68-a602-2bbc88ee6929",
+        "notes": "German female voice 2"
+    },
+    {
         "name": "So Horny (SFW)",
         "language": "Horn",
         "uuid": "08780708-C473-4C22-B2E9-4B66B3C79DE1"
@@ -929,7 +942,7 @@
     {
         "name": "Sylus (A.I. Generated)",
         "language": "English",
-        "uuid": "16c19f73-dfa4-4402-bfd4-c03b603fba63",
+        "uuid": "5a361b8f-8c5f-4cbf-b45f-26ae104a70c5",
         "author": "ArvyMinsk",
         "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/68"
     },
@@ -960,6 +973,13 @@
         "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/10"
     },
     {
+        "name": "Tony Soprano",
+        "language": "English",
+        "uuid": "688ac8c0-5800-4b58-b0ff-a80d3fb47c78",
+        "author": "jsdt76-sketch",
+        "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/224"
+    },
+    {
         "name": "Union Co. Traffic Officers Assoc.",
         "language": "English",
         "uuid": "CB6BA079-93EB-46E4-A8F0-C6BC78EEC877"
@@ -967,9 +987,10 @@
     {
         "name": "Vivek Ponnusamy (Samir, you're breaking the car!)",
         "language": "English",
-        "uuid": "b2ddf4b7-0884-441b-96ab-e3b82a5b76bd",
+        "uuid": "705451aa-da10-4559-9f40-cff2707f7402",
         "author": "tutaf",
-        "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/60"
+        "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/60",
+        "notes": "; recreated by Doudski"
     },
     {
         "name": "Voix de Dédé Saint-Prix",
@@ -1007,6 +1028,18 @@
         "author_link": "https://github.com/tmp483/waze-voicepack-links/tree/main"
     },
     {
+        "uuid": "6e513d97-4285-42e2-9a61-e9b53baf7215",
+        "name": "Rory Mercury",
+        "language": "English",
+        "author": "desertrat2024",
+        "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/pull/185/",
+        "set_name": "Rory Mercury",
+        "owner": "1|global|894298598",
+        "revision": 0,
+        "is_uploaded": 2,
+        "has_new_version": 0
+    },
+    {
         "name": "Tural optimized",
         "language": "Azerbaijani",
         "uuid": "0a0bef28-409b-4bff-a565-40b1401590fe",
@@ -1029,6 +1062,40 @@
         "language": "Azerbaijani",
         "uuid": "ce1a5620-dddc-4478-8b7a-92dc37c68260",
         "author": "Ismat Sadigov"
+        "name": "Quandale Dingle",
+        "language": "English",
+        "uuid": "d50d5d44-2359-4d7f-b5c4-0de11bd1a51b",
+        "author": "Oamigo3",
+        "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/191"
+    },
+    {
+        "name": "HAL9000",
+        "language": "English",
+        "uuid": "7a026da0-4036-4b2f-95c8-08c9c0b540b4",
+        "author": "nodefive",
+        "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/187"
+    },
+    {
+        "name": "iRobot's Sonny",
+        "language": "English",
+        "uuid": "0823c5d2-195f-4d83-abfc-8498680f9471",
+        "author": "nodefive",
+        "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/187"
+    },
+    {
+        "name": "KITT (Knight Rider)",
+        "language": "English",
+        "uuid": "76464146-a3fb-48c9-808f-1f23a11af3a3",
+        "author": "Thetasigma815",
+        "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/203"
+    },
+    {
+        "name": "Skyrim (Dragonborn)",
+        "language": "English",
+        "uuid": "bcf8a9b6-5083-4288-a755-422fd940fb13",
+        "author": "urulock-max",
+        "author_link": "https://github.com/pipeeeeees/waze-voicepack-links/issues/212"
     }
 ]
+
 }
